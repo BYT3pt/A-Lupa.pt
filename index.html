@@ -38,7 +38,28 @@
     <div><b>Tu decides</b><span>Lê. Compara. Decide. O veredicto é teu.</span></div>
   </div>
   <a class="ig" href="https://www.instagram.com/a.lupa.pt" target="_blank" rel="noopener">Segue @a.lupa.pt no Instagram →</a>
+  <section id="newsletter" style="margin-top:56px;border:1px solid #333;border-radius:12px;padding:28px 24px;text-align:left">
+    <h2 style="font-size:26px;margin-bottom:8px">Recebe a comparação todos os dias</h2>
+    <p style="font-family:Arial,sans-serif;color:#999;font-size:15px;line-height:1.6;margin-bottom:18px">Uma email por dia, de manhã, com a comparação do dia anterior. Grátis, sem spam. Podes cancelar quando quiseres.</p>
+    <form id="form-news" action="https://formsubmit.co/geral@alupa.me" method="POST" style="display:flex;gap:10px;flex-wrap:wrap">
+      <input type="hidden" name="_subject" value="Nova subscrição — A Lupa">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://alupa.me/?obrigado=1">
+      <input type="text" name="_honey" style="display:none">
+      <input type="email" name="email" required placeholder="O teu email" style="flex:1;min-width:220px;font-family:Arial,sans-serif;font-size:16px;padding:13px 16px;border-radius:999px;border:1px solid #555;background:#111;color:#fff;outline:none">
+      <button type="submit" style="font-family:Arial,sans-serif;font-weight:700;font-size:15px;color:#111;background:#ffd400;border:none;border-radius:999px;padding:13px 26px;cursor:pointer">Quero receber</button>
+    </form>
+    <p id="obrigado" style="display:none;font-family:Arial,sans-serif;color:#ffd400;font-size:16px;margin-top:6px">Obrigado! Vais receber a próxima comparação por email.</p>
+  </section>
 </main>
+<script>
+  if (new URLSearchParams(location.search).get('obrigado') === '1') {
+    document.getElementById('form-news').style.display = 'none';
+    document.getElementById('obrigado').style.display = 'block';
+    document.getElementById('newsletter').scrollIntoView();
+  }
+</script>
 <footer>© 2026 A Lupa · Lê. Compara. Decide.</footer>
 </body>
 </html>
