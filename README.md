@@ -4,7 +4,7 @@ Site oficial de **A Lupa** — a mesma notícia, em vários jornais.
 
 ## Estado atual
 
-Página "Brevemente" (`index.html`): título, o que fazemos, ligação para o Instagram [@a.lupa.pt](https://www.instagram.com/a.lupa.pt).
+Página "Brevemente" (`index.html`): título, o que fazemos, ligação para o Instagram [@anossalupa](https://www.instagram.com/anossalupa).
 
 ## Publicar com GitHub Pages (grátis)
 
@@ -18,5 +18,5 @@ Quando `a-lupa.pt` estiver registado, apontar o DNS para o GitHub Pages e adicio
 
 ## Instagram
 
-- Conta: [@a.lupa.pt](https://www.instagram.com/a.lupa.pt)
+- Conta: [@anossalupa](https://www.instagram.com/anossalupa)
 - Publicação diária às 01h00, feita pela Raphaella (Muse), com aprovação autónoma do Luís só para esta conta.
