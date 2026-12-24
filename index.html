@@ -8,7 +8,10 @@
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
-  header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center}
+  header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  nav{font-family:Arial,sans-serif;font-size:14px}
+  nav a{color:#bbb;text-decoration:none;margin-left:20px}
+  nav a:hover{color:#ffd400}
   .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
   .brand span{color:#ffd400}
   .tag{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
@@ -27,7 +30,7 @@
 </style>
 </head>
 <body>
-<header><div class="brand">A LUPA<span>.</span></div><div class="tag">Brevemente</div></header>
+<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></nav></header>
 <main>
   <h1>A mesma notícia,<br>em <em>vários jornais.</em></h1>
   <p class="lead">Comparamos títulos, números e omissões nos principais media portugueses. Sem opinião escondida. Com fontes sempre na legenda.</p>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Método — A Lupa</title>
+<meta name="description" content="Como a Lupa compara a mesma notícia em vários jornais: o que fazemos, como comparamos e o veredicto.">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
+  header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em;text-decoration:none;color:#fff}
+  .brand span{color:#ffd400}
+  nav{font-family:Arial,sans-serif;font-size:14px}
+  nav a{color:#bbb;text-decoration:none;margin-left:20px}
+  nav a:hover,nav a.active{color:#ffd400}
+  main{flex:1;max-width:760px;margin:0 auto;padding:56px 24px}
+  h1{font-size:clamp(36px,6vw,56px);line-height:1.1}
+  h1 em{color:#ffd400;font-style:normal}
+  p.lead{font-family:Arial,sans-serif;color:#bbb;font-size:18px;line-height:1.6;margin:24px 0 40px}
+  h2{font-size:26px;margin:40px 0 14px}
+  h2 span{color:#ffd400}
+  p,li{font-family:Arial,sans-serif;color:#ddd;font-size:16px;line-height:1.7}
+  ol{margin:0 0 0 22px}
+  ol li{margin-bottom:10px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:16px}
+  .cards div{border:1px solid #333;border-radius:12px;padding:20px}
+  .cards b{display:block;font-size:17px;margin-bottom:8px}
+  .cards span{color:#999;font-size:14px;line-height:1.5}
+  .rule{border:1px solid #ffd400;border-radius:12px;padding:24px;margin-top:40px}
+  .rule p{color:#fff}
+  footer{padding:24px;text-align:center;font-family:Arial,sans-serif;color:#777;font-size:13px;border-top:1px solid #222}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/">A LUPA<span>.</span></a><nav><a href="/">Início</a><a href="/metodo.html" class="active">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></nav></header>
+<main>
+  <h1>O método <em>da Lupa.</em></h1>
+  <p class="lead">A mesma notícia, em vários jornais. Todos os dias comparamos títulos, números e omissões — e mostramos lado a lado. Sem opinião escondida.</p>
+
+  <h2>Como comparamos</h2>
+  <ol>
+    <li>Lemos o artigo todo, não só o título.</li>
+    <li>Comparamos título, lead, números, fontes citadas e hora da última atualização.</li>
+    <li>Procuramos o que cada órgão omitiu.</li>
+    <li>Damos o veredicto — e mostramos a prova.</li>
+  </ol>
+
+  <h2>O veredicto</h2>
+  <div class="cards">
+    <div><b>🟢 Coerente</b><span>Todos dizem o mesmo, com os mesmos números.</span></div>
+    <div><b>🟡 Divergente</b><span>Há diferenças que importa ver.</span></div>
+    <div><b>🔴 Contraditório</b><span>Os relatos não batem certo, ou o título engana.</span></div>
+  </div>
+
+  <div class="rule">
+    <h2 style="margin-top:0">A regra de ouro</h2>
+    <p>Nunca dizemos que um órgão está a mentir sem prova. Dizemos: «o Público diz A, a SIC diz B». Lê. Compara. Decide.</p>
+  </div>
+</main>
+<footer>© 2026 A Lupa · Lê. Compara. Decide.</footer>
+</body>
+</html>
