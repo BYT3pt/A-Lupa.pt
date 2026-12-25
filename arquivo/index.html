@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arquivo — A Lupa</title>
-<meta name="description" content="Todas as comparações da Lupa, da mais recente para a mais antiga.">
+<meta name="description" content="Todas as comparações da Lupa, organizadas por tema.">
 <style>  *{box-sizing:border-box;margin:0;padding:0}
   body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
   header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
@@ -27,6 +27,11 @@
   footer{padding:24px;text-align:center;font-family:Arial,sans-serif;color:#777;font-size:13px;border-top:1px solid #222}
   a.ig{color:#fff;text-decoration:none;border:1px solid #555;border-radius:999px;padding:10px 20px;display:inline-block;margin-top:16px;font-family:Arial,sans-serif;font-size:14px}
   a.ig:hover{border-color:#ffd400;color:#ffd400}
+  .temas{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
+  .temas a{font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#111;background:#ffd400;border-radius:999px;padding:8px 16px;text-decoration:none}
+  .temas a.vazio{background:transparent;color:#ffd400;border:1px solid #ffd400}
+  .tema-titulo{font-family:Arial,sans-serif;font-size:22px;color:#ffd400;margin:36px 0 4px}
+  .tema-sub{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-bottom:16px}
 </style>
 </head>
 <body>
@@ -34,7 +39,26 @@
 <main>
   <div class="kicker">Arquivo</div>
   <h1>Todas as comparações</h1>
-  <p class="lead">Da mais recente para a mais antiga. Cada comparação traz os títulos lado a lado, os números que não batem e o veredicto.</p>
+  <p class="lead">Organizadas por tema. Cada comparação traz os títulos lado a lado, os números que não batem e o veredicto.</p>
+  <div class="temas">
+    <a href="#politica">Política</a>
+    <a href="#economia">Economia</a>
+    <a href="#desporto">Desporto</a>
+    <a href="#sociedade" class="vazio">Sociedade</a>
+    <a href="#cultura">Cultura</a>
+    <a href="#internacional" class="vazio">Internacional</a>
+  </div>
+
+  <h2 class="tema-titulo" id="politica">Política</h2>
+  <p class="tema-sub">Orçamento, governo, leis e instituições.</p>
+    <div style="border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px">
+      <div style="font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase">Orçamento 2027 · 23 dezembro 2026</div>
+      <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif"><a href="/arquivo/2026-12-23-oe2027.html" style="color:#fff;text-decoration:none">O Orçamento vai ao Constitucional</a></h2>
+      <p style="font-family:Arial,sans-serif;color:#999;font-size:14px">Veredicto: <b style="color:#ffd400">DIVERGENTE</b></p>
+    </div>
+
+  <h2 class="tema-titulo" id="economia">Economia</h2>
+  <p class="tema-sub">Bancos, empresas, greves e o dinheiro de todos os dias.</p>
     <div style="border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px">
       <div style="font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase">CGD · 24 dezembro 2026</div>
       <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif"><a href="/arquivo/2026-12-24-cgd.html" style="color:#fff;text-decoration:none">A Caixa voltou</a></h2>
@@ -45,16 +69,31 @@
       <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif"><a href="/arquivo/2026-12-24-greves.html" style="color:#fff;text-decoration:none">Fim de ano em greve</a></h2>
       <p style="font-family:Arial,sans-serif;color:#999;font-size:14px">Veredicto: <b style="color:#ffd400">DIVERGENTE</b></p>
     </div>
-    <div style="border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px">
-      <div style="font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase">Orçamento 2027 · 23 dezembro 2026</div>
-      <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif"><a href="/arquivo/2026-12-23-oe2027.html" style="color:#fff;text-decoration:none">O Orçamento vai ao Constitucional</a></h2>
-      <p style="font-family:Arial,sans-serif;color:#999;font-size:14px">Veredicto: <b style="color:#ffd400">DIVERGENTE</b></p>
+
+  <h2 class="tema-titulo" id="desporto">Desporto</h2>
+  <p class="tema-sub">As comparações de desporto vivem na conta própria: A Lupa Desportiva.</p>
+    <div style="border:1px solid #ffd400;border-radius:12px;padding:20px 22px;margin-bottom:16px">
+      <div style="font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase">A Lupa Desportiva</div>
+      <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif">O mesmo jogo, em vários jornais</h2>
+      <p style="font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6">Futebol nacional, arbitragem, VAR, mercado e declarações — comparados como na Lupa, todos os dias.</p>
+      <p><a href="https://www.instagram.com/anossalupasports" target="_blank" rel="noopener" style="color:#ffd400;font-family:Arial,sans-serif;font-size:15px">Segue @anossalupasports no Instagram →</a></p>
     </div>
+
+  <h2 class="tema-titulo" id="sociedade">Sociedade</h2>
+  <p class="tema-sub">Saúde, educação, justiça e a vida de todos os dias.</p>
+  <p style="font-family:Arial,sans-serif;color:#777;font-size:15px">Ainda sem comparações neste tema.</p>
+
+  <h2 class="tema-titulo" id="cultura">Cultura</h2>
+  <p class="tema-sub">Cinema, música, livros e figuras públicas.</p>
     <div style="border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px">
       <div style="font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase">Cinema · 23 dezembro 2026</div>
       <h2 style="margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif"><a href="/arquivo/2026-12-23-eastwood.html" style="color:#fff;text-decoration:none">O último cowboy</a></h2>
       <p style="font-family:Arial,sans-serif;color:#999;font-size:14px">Veredicto: <b style="color:#ffd400">DIVERGENTE</b></p>
     </div>
+
+  <h2 class="tema-titulo" id="internacional">Internacional</h2>
+  <p class="tema-sub">O mundo lá fora, contado pelos media portugueses.</p>
+  <p style="font-family:Arial,sans-serif;color:#777;font-size:15px">Ainda sem comparações neste tema.</p>
 </main>
 <footer>© 2026 A Lupa · Lê. Compara. Decide.<br><a class="ig" href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">Segue @anossalupa no Instagram →</a></footer>
 </body>
