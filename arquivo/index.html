@@ -11,6 +11,13 @@
   nav{font-family:Arial,sans-serif;font-size:14px}
   nav a{color:#bbb;text-decoration:none;margin-left:20px}
   nav a:hover{color:#ffd400}
+  details.sobre{display:inline-block;position:relative;margin-left:20px}
+  details.sobre summary{cursor:pointer;list-style:none;color:#bbb}
+  details.sobre summary::-webkit-details-marker{display:none}
+  details.sobre summary:hover{color:#ffd400}
+  .sobre-menu{position:absolute;right:0;top:130%;background:#1a1a1a;border:1px solid #333;border-radius:10px;padding:8px;min-width:170px;z-index:10}
+  .sobre-menu a{display:block;margin:0;padding:8px 10px;color:#bbb}
+  .sobre-menu a:hover{color:#ffd400}
   .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
   .brand span{color:#ffd400}
   main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px;width:100%}
@@ -36,7 +43,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 </head>
 <body>
-<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a><a href="/arquivo/">Arquivo</a></nav></header>
+<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></nav></header>
 <main>
   <div class="kicker">Arquivo</div>
   <h1>Todas as comparações</h1>

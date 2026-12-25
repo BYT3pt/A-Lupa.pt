@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economia — A Lupa</title>
+<meta name="description" content="Comparações de economia na Lupa.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<style>  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
+  header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+  nav{font-family:Arial,sans-serif;font-size:14px}
+  nav a{color:#bbb;text-decoration:none;margin-left:20px}
+  nav a:hover{color:#ffd400}
+  .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
+  .brand span{color:#ffd400}
+  details.sobre{display:inline-block;position:relative;margin-left:20px}
+  details.sobre summary{cursor:pointer;list-style:none;color:#bbb}
+  details.sobre summary::-webkit-details-marker{display:none}
+  details.sobre summary:hover{color:#ffd400}
+  .sobre-menu{position:absolute;right:0;top:130%;background:#1a1a1a;border:1px solid #333;border-radius:10px;padding:8px;min-width:170px;z-index:10}
+  .sobre-menu a{display:block;margin:0;padding:8px 10px;color:#bbb}
+  .sobre-menu a:hover{color:#ffd400}
+  main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px;width:100%}
+  .kicker{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  h1{font-size:clamp(36px,7vw,56px);line-height:1.08;margin:14px 0 20px}
+  p.lead{font-family:Arial,sans-serif;color:#ddd;font-size:18px;line-height:1.7;margin-bottom:16px}
+  .tema-titulo{font-family:Arial,sans-serif;font-size:22px;color:#ffd400;margin:36px 0 4px}
+  .tema-sub{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-bottom:16px}
+  .card{border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .card .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .card h2{margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif}
+  .card h2 a{color:#fff;text-decoration:none}
+  .card h2 a:hover{color:#ffd400}
+  .card p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
+  .card .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
+  .card .veredicto b{color:#ffd400}
+  .card-destaque{border:1px solid #ffd400;border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .card-destaque .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .card-destaque h2{margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif}
+  .card-destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
+  .card-destaque a{color:#ffd400;font-family:Arial,sans-serif;font-size:15px}
+  .vazio{font-family:Arial,sans-serif;color:#777;font-size:15px}
+  .grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+  .tile{border:1px solid #333;border-radius:12px;padding:20px 22px;text-decoration:none;display:block}
+  .tile:hover{border-color:#ffd400}
+  .tile .nome{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  .tile h3{color:#fff;font-size:21px;margin:10px 0 6px}
+  .tile p{font-family:Arial,sans-serif;color:#999;font-size:14px;line-height:1.5}
+  .destaque{border:1px solid #ffd400;border-radius:12px;padding:24px;margin-top:24px}
+  .destaque .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .destaque h2{margin:10px 0 6px;font-size:30px}
+  .destaque h2 a{color:#fff;text-decoration:none}
+  .destaque h2 a:hover{color:#ffd400}
+  .destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:16px;line-height:1.6}
+  .destaque .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
+  .destaque .veredicto b{color:#ffd400}
+  a.ig{display:inline-block;margin-top:40px;font-family:Arial,sans-serif;color:#fff;text-decoration:none;border:1px solid #555;border-radius:999px;padding:12px 24px}
+  a.ig:hover{border-color:#ffd400;color:#ffd400}
+  footer{padding:24px;text-align:center;font-family:Arial,sans-serif;color:#777;font-size:13px;border-top:1px solid #222}
+  footer a{color:#999;text-decoration:none}
+  footer a:hover{color:#ffd400}
+</style>
+</head>
+<body>
+<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></nav></header>
+<main>
+  <div class="kicker">Economia</div>
+  <h1>Economia</h1>
+  <p class="lead">Bancos, empresas, greves e o dinheiro de todos os dias.</p>
+  <div class="card">
+    <div class="meta">CGD · 24 dezembro 2026</div>
+    <h2><a href="/arquivo/2026-12-24-cgd.html">A Caixa voltou</a></h2>
+    <p>A app da Caixa voltou — mas a história não é igual em todos os jornais.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+  <div class="card">
+    <div class="meta">Greves · 24 dezembro 2026</div>
+    <h2><a href="/arquivo/2026-12-24-greves.html">Fim de ano em greve</a></h2>
+    <p>O fim de ano vai ser em greve — e os números não batem.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+
+</main>
+<footer>© 2026 A Lupa · Lê. Compara. Decide. · <a href="/arquivo/">Arquivo completo</a> · <a href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">@anossalupa</a></footer>
+</body>
+</html>

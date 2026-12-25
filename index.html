@@ -6,8 +6,7 @@
 <title>A Lupa — A mesma notícia, em vários jornais</title>
 <meta name="description" content="A mesma notícia, em vários jornais. Comparamos títulos, números e omissões. Fontes sempre na legenda.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<style>
-  *{box-sizing:border-box;margin:0;padding:0}
+<style>  *{box-sizing:border-box;margin:0;padding:0}
   body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
   header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
   nav{font-family:Arial,sans-serif;font-size:14px}
@@ -15,13 +14,17 @@
   nav a:hover{color:#ffd400}
   .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
   .brand span{color:#ffd400}
+  details.sobre{display:inline-block;position:relative;margin-left:20px}
+  details.sobre summary{cursor:pointer;list-style:none;color:#bbb}
+  details.sobre summary::-webkit-details-marker{display:none}
+  details.sobre summary:hover{color:#ffd400}
+  .sobre-menu{position:absolute;right:0;top:130%;background:#1a1a1a;border:1px solid #333;border-radius:10px;padding:8px;min-width:170px;z-index:10}
+  .sobre-menu a{display:block;margin:0;padding:8px 10px;color:#bbb}
+  .sobre-menu a:hover{color:#ffd400}
   main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px;width:100%}
   .kicker{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
   h1{font-size:clamp(36px,7vw,56px);line-height:1.08;margin:14px 0 20px}
   p.lead{font-family:Arial,sans-serif;color:#ddd;font-size:18px;line-height:1.7;margin-bottom:16px}
-  .temas{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 8px}
-  .temas a{font-family:Arial,sans-serif;font-size:14px;font-weight:700;color:#111;background:#ffd400;border-radius:999px;padding:8px 16px;text-decoration:none}
-  .temas a.vazio{background:transparent;color:#ffd400;border:1px solid #ffd400}
   .tema-titulo{font-family:Arial,sans-serif;font-size:22px;color:#ffd400;margin:36px 0 4px}
   .tema-sub{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-bottom:16px}
   .card{border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px}
@@ -38,75 +41,47 @@
   .card-destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
   .card-destaque a{color:#ffd400;font-family:Arial,sans-serif;font-size:15px}
   .vazio{font-family:Arial,sans-serif;color:#777;font-size:15px}
+  .grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
+  .tile{border:1px solid #333;border-radius:12px;padding:20px 22px;text-decoration:none;display:block}
+  .tile:hover{border-color:#ffd400}
+  .tile .nome{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  .tile h3{color:#fff;font-size:21px;margin:10px 0 6px}
+  .tile p{font-family:Arial,sans-serif;color:#999;font-size:14px;line-height:1.5}
+  .destaque{border:1px solid #ffd400;border-radius:12px;padding:24px;margin-top:24px}
+  .destaque .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .destaque h2{margin:10px 0 6px;font-size:30px}
+  .destaque h2 a{color:#fff;text-decoration:none}
+  .destaque h2 a:hover{color:#ffd400}
+  .destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:16px;line-height:1.6}
+  .destaque .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
+  .destaque .veredicto b{color:#ffd400}
   a.ig{display:inline-block;margin-top:40px;font-family:Arial,sans-serif;color:#fff;text-decoration:none;border:1px solid #555;border-radius:999px;padding:12px 24px}
   a.ig:hover{border-color:#ffd400;color:#ffd400}
   footer{padding:24px;text-align:center;font-family:Arial,sans-serif;color:#777;font-size:13px;border-top:1px solid #222}
+  footer a{color:#999;text-decoration:none}
+  footer a:hover{color:#ffd400}
 </style>
 </head>
 <body>
-<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a><a href="/arquivo/">Arquivo</a></nav></header>
+<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></nav></header>
 <main>
   <div class="kicker">A Lupa</div>
   <h1>A mesma notícia,<br>em <em style="color:#ffd400;font-style:normal">vários jornais.</em></h1>
   <p class="lead">Comparamos títulos, números e omissões nos principais media portugueses. Sem opinião escondida. Com fontes sempre na legenda.</p>
-  <div class="temas">
-    <a href="#politica">Política</a>
-    <a href="#economia">Economia</a>
-    <a href="#desporto">Desporto</a>
-    <a href="#sociedade" class="vazio">Sociedade</a>
-    <a href="#cultura">Cultura</a>
-    <a href="#internacional" class="vazio">Internacional</a>
-  </div>
-
-  <h2 class="tema-titulo" id="politica">Política</h2>
-  <p class="tema-sub">Orçamento, governo, leis e instituições.</p>
-  <div class="card">
-    <div class="meta">Orçamento 2027 · 23 dezembro 2026</div>
-    <h2><a href="/arquivo/2026-12-23-oe2027.html">O Orçamento vai ao Constitucional</a></h2>
-    <p>Seguro promulgou o Orçamento do Estado para 2027 — e mandou três normas ao Tribunal Constitucional.</p>
-    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
-  </div>
-
-  <h2 class="tema-titulo" id="economia">Economia</h2>
-  <p class="tema-sub">Bancos, empresas, greves e o dinheiro de todos os dias.</p>
-  <div class="card">
-    <div class="meta">CGD · 24 dezembro 2026</div>
+  <div class="destaque">
+    <div class="meta">Em destaque · CGD · 24 dezembro 2026</div>
     <h2><a href="/arquivo/2026-12-24-cgd.html">A Caixa voltou</a></h2>
     <p>A app da Caixa voltou — mas a história não é igual em todos os jornais.</p>
     <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
   </div>
-  <div class="card">
-    <div class="meta">Greves · 24 dezembro 2026</div>
-    <h2><a href="/arquivo/2026-12-24-greves.html">Fim de ano em greve</a></h2>
-    <p>O fim de ano vai ser em greve — e os números não batem.</p>
-    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  <div class="grelha">
+    <a class="tile" href="/politica.html"><div class="nome">Política</div><h3>O Orçamento vai ao Constitucional</h3><p>23 dezembro 2026 · 1 comparação</p></a>
+    <a class="tile" href="/economia.html"><div class="nome">Economia</div><h3>A Caixa voltou</h3><p>24 dezembro 2026 · 2 comparações</p></a>
+    <a class="tile" href="/desporto.html"><div class="nome">Desporto</div><h3>A Lupa Desportiva</h3><p>O mesmo jogo, em vários jornais</p></a>
+    <a class="tile" href="/sociedade.html"><div class="nome">Sociedade</div><h3>Em breve</h3><p>Ainda sem comparações neste tema</p></a>
+    <a class="tile" href="/cultura.html"><div class="nome">Cultura</div><h3>O último cowboy</h3><p>23 dezembro 2026 · 1 comparação</p></a>
+    <a class="tile" href="/internacional.html"><div class="nome">Internacional</div><h3>Em breve</h3><p>Ainda sem comparações neste tema</p></a>
   </div>
-
-  <h2 class="tema-titulo" id="desporto">Desporto</h2>
-  <p class="tema-sub">As comparações de desporto vivem na conta própria: A Lupa Desportiva.</p>
-  <div class="card-destaque">
-    <div class="meta">A Lupa Desportiva</div>
-    <h2>O mesmo jogo, em vários jornais</h2>
-    <p>Futebol nacional, arbitragem, VAR, mercado e declarações — comparados como na Lupa, todos os dias.</p>
-    <p><a href="https://www.instagram.com/anossalupasports" target="_blank" rel="noopener">Segue @anossalupasports no Instagram →</a></p>
-  </div>
-
-  <h2 class="tema-titulo" id="sociedade">Sociedade</h2>
-  <p class="tema-sub">Saúde, educação, justiça e a vida de todos os dias.</p>
-  <p class="vazio">Ainda sem comparações neste tema.</p>
-
-  <h2 class="tema-titulo" id="cultura">Cultura</h2>
-  <p class="tema-sub">Cinema, música, livros e figuras públicas.</p>
-  <div class="card">
-    <div class="meta">Cinema · 23 dezembro 2026</div>
-    <h2><a href="/arquivo/2026-12-23-eastwood.html">O último cowboy</a></h2>
-    <p>Clint Eastwood morreu aos 96 anos, no seu rancho em Carmel, na Califórnia.</p>
-    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
-  </div>
-
-  <h2 class="tema-titulo" id="internacional">Internacional</h2>
-  <p class="tema-sub">O mundo lá fora, contado pelos media portugueses.</p>
-  <p class="vazio">Ainda sem comparações neste tema.</p>
 
   <div style="text-align:center"><a class="ig" href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">Segue @anossalupa no Instagram →</a></div>
   <section id="newsletter" style="margin-top:56px;border:1px solid #333;border-radius:12px;padding:28px 24px;text-align:left">
@@ -126,21 +101,10 @@
   <section id="premium" style="margin-top:32px;border:1px solid #ffd400;border-radius:12px;padding:28px 24px;text-align:left">
     <h2 style="font-size:26px;margin-bottom:8px">Lupa Premium <span style="color:#ffd400;font-size:15px;font-family:Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase">Brevemente</span></h2>
     <p style="font-family:Arial,sans-serif;color:#bbb;font-size:15px;line-height:1.6;margin-bottom:18px">O post diário continua grátis para todos, para sempre. O Premium paga a profundidade: a análise completa, as fontes lado a lado, o arquivo e o voto no tema do dia seguinte. O veredicto, as correções e as fontes nunca são pagos.</p>
-    <ul style="font-family:Arial,sans-serif;color:#ddd;font-size:15px;line-height:1.9;margin:0 0 18px 20px">
-      <li><b style="color:#fff">Análise Completa</b> todos os dias — a tabela de fontes completa, com o título exato de cada órgão, números, horas e a citação mais importante.</li>
-      <li><b style="color:#fff">O que cada órgão omitiu</b> — uma linha por órgão com o facto relevante que não contou.</li>
-      <li><b style="color:#fff">A linha do tempo</b> — quando apareceu cada versão, para ver quem corrigiu e quem não corrigiu.</li>
-      <li><b style="color:#fff">Alertas de correções</b> — se um órgão corrigir o artigo depois do post, sabes no dia seguinte, com antes/depois.</li>
-      <li><b style="color:#fff">A Semana sob a Lupa</b> — o título mais enganador, o órgão mais coerente e o facto mais omitido da semana.</li>
-      <li><b style="color:#fff">Barómetro dos Media</b> mensal — o quadro de cada órgão no mês.</li>
-      <li><b style="color:#fff">Arquivo pesquisável</b> de todas as comparações, por tema, órgão e data.</li>
-      <li><b style="color:#fff">Voto no tema</b> — os Premium votam na segunda notícia do dia seguinte.</li>
-    </ul>
     <p style="font-family:Arial,sans-serif;font-size:19px;margin-bottom:6px"><b style="color:#ffd400">4,99 €/mês</b> <span style="color:#999">ou</span> <b style="color:#ffd400">49 €/ano</b></p>
     <p style="font-family:Arial,sans-serif;color:#bbb;font-size:15px;line-height:1.6;margin-bottom:6px"><b style="color:#fff">Fundador — 99 €/ano, limitado aos primeiros 100:</b> nome no arquivo, preço de fundador enquanto mantiveres a subscrição e voto duplo no tema.</p>
     <p style="font-family:Arial,sans-serif;color:#999;font-size:15px;line-height:1.6">O Premium só abre quando chegarmos aos 500 emails gratuitos. Por agora, junta-te à lista gratuita no formulário acima — é por aí que vamos avisar quando abrir.</p>
   </section>
-</main>
 <script>
   if (new URLSearchParams(location.search).get('obrigado') === '1') {
     document.getElementById('form-news').style.display = 'none';
@@ -148,6 +112,7 @@
     document.getElementById('newsletter').scrollIntoView();
   }
 </script>
-<footer>© 2026 A Lupa · Lê. Compara. Decide.</footer>
+</main>
+<footer>© 2026 A Lupa · Lê. Compara. Decide. · <a href="/arquivo/">Arquivo completo</a> · <a href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">@anossalupa</a></footer>
 </body>
 </html>
