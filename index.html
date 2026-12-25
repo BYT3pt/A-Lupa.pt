@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A Lupa — Brevemente</title>
+<title>A Lupa — A mesma notícia, em vários jornais</title>
 <meta name="description" content="A mesma notícia, em vários jornais. Comparamos títulos, números e omissões. Fontes sempre na legenda.">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
@@ -14,13 +15,21 @@
   nav a:hover{color:#ffd400}
   .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
   .brand span{color:#ffd400}
-  .tag{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-  main{flex:1;display:flex;flex-direction:column;justify-content:center;max-width:760px;margin:0 auto;padding:64px 24px;text-align:center}
-  h1{font-size:clamp(44px,8vw,84px);line-height:1.05}
-  h1 em{color:#ffd400;font-style:normal}
-  p.lead{font-family:Arial,sans-serif;color:#bbb;font-size:19px;line-height:1.6;margin:28px 0 36px}
-  .soon{display:inline-block;font-family:Arial,sans-serif;font-weight:700;letter-spacing:.2em;text-transform:uppercase;font-size:13px;color:#111;background:#ffd400;padding:14px 26px;border-radius:999px}
-  .points{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:56px;font-family:Arial,sans-serif}
+  main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px;width:100%}
+  .kicker{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
+  h1{font-size:clamp(36px,7vw,56px);line-height:1.08;margin:14px 0 20px}
+  p.lead{font-family:Arial,sans-serif;color:#ddd;font-size:18px;line-height:1.7;margin-bottom:16px}
+  h2.secao{font-family:Arial,sans-serif;font-size:18px;margin:36px 0 16px;color:#ffd400}
+  .card{border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px}
+  .card .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+  .card h3{margin:10px 0 6px;font-size:24px}
+  .card h3 a{color:#fff;text-decoration:none}
+  .card h3 a:hover{color:#ffd400}
+  .card p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
+  .card .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
+  .card .veredicto b{color:#ffd400}
+  .mais{display:inline-block;margin-top:8px;font-family:Arial,sans-serif;color:#ffd400;text-decoration:none;font-size:15px}
+  .points{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:48px;font-family:Arial,sans-serif}
   .points div{border:1px solid #333;border-radius:12px;padding:18px 20px;max-width:220px;text-align:left}
   .points b{display:block;margin-bottom:6px}
   .points span{color:#999;font-size:14px;line-height:1.5}
@@ -32,15 +41,43 @@
 <body>
 <header><div class="brand">A LUPA<span>.</span></div><nav><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a><a href="/arquivo/">Arquivo</a></nav></header>
 <main>
-  <h1>A mesma notícia,<br>em <em>vários jornais.</em></h1>
+  <div class="kicker">A Lupa</div>
+  <h1>A mesma notícia,<br>em <em style="color:#ffd400;font-style:normal">vários jornais.</em></h1>
   <p class="lead">Comparamos títulos, números e omissões nos principais media portugueses. Sem opinião escondida. Com fontes sempre na legenda.</p>
-  <span class="soon">Brevemente em alupa.me</span>
+
+  <h2 class="secao">Últimas comparações</h2>
+  <div class="card">
+    <div class="meta">CGD · Economia · 24 dezembro 2026</div>
+    <h3><a href="/arquivo/2026-12-24-cgd.html">A Caixa voltou</a></h3>
+    <p>A app da Caixa voltou — mas a história não é igual em todos os jornais.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+  <div class="card">
+    <div class="meta">Greves · Economia · 24 dezembro 2026</div>
+    <h3><a href="/arquivo/2026-12-24-greves.html">Fim de ano em greve</a></h3>
+    <p>O fim de ano vai ser em greve — e os números não batem.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+  <div class="card">
+    <div class="meta">Orçamento 2027 · Política · 23 dezembro 2026</div>
+    <h3><a href="/arquivo/2026-12-23-oe2027.html">O Orçamento vai ao Constitucional</a></h3>
+    <p>Seguro promulgou o Orçamento do Estado para 2027 — e mandou três normas ao Tribunal Constitucional.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+  <div class="card">
+    <div class="meta">Cinema · Cultura · 23 dezembro 2026</div>
+    <h3><a href="/arquivo/2026-12-23-eastwood.html">O último cowboy</a></h3>
+    <p>Clint Eastwood morreu aos 96 anos, no seu rancho em Carmel, na Califórnia.</p>
+    <p class="veredicto">Veredicto: <b>DIVERGENTE</b></p>
+  </div>
+  <a class="mais" href="/arquivo/">Ver todas as comparações por tema →</a>
+
   <div class="points">
     <div><b>Comparamos</b><span>A mesma notícia, lado a lado, em 3 a 5 órgãos.</span></div>
     <div><b>Mostramos</b><span>Contradições, omissões e títulos enganadores, com prova.</span></div>
     <div><b>Tu decides</b><span>Lê. Compara. Decide. O veredicto é teu.</span></div>
   </div>
-  <a class="ig" href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">Segue @anossalupa no Instagram →</a>
+  <div style="text-align:center"><a class="ig" href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">Segue @anossalupa no Instagram →</a></div>
   <section id="newsletter" style="margin-top:56px;border:1px solid #333;border-radius:12px;padding:28px 24px;text-align:left">
     <h2 style="font-size:26px;margin-bottom:8px">Recebe a comparação todos os dias</h2>
     <p style="font-family:Arial,sans-serif;color:#999;font-size:15px;line-height:1.6;margin-bottom:18px">Uma email por dia, de manhã, com a comparação do dia anterior. Grátis, sem spam. Podes cancelar quando quiseres.</p>
