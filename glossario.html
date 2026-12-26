@@ -14,13 +14,23 @@ a{color:#ffd400}
 .sans{font-family:Arial,Helvetica,sans-serif}
 /* ---------- header ---------- */
 header.top{position:sticky;top:0;z-index:50;background:#111;border-bottom:1px solid #222}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1060px;margin:0 auto;padding:14px 20px 10px}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1060px;margin:0 auto;padding:14px 20px 10px}
 .brand{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:.14em;font-size:22px;color:#fff;text-decoration:none;white-space:nowrap}
 .brand span{color:#ffd400}
 .topmeta{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#999;text-align:right}
 .topmeta .data{color:#ccc}
 .btn-sub{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:14px;color:#111;background:#ffd400;border-radius:999px;padding:9px 18px;text-decoration:none;margin-left:12px;white-space:nowrap}
 .btn-sub:hover{background:#ffe14d}
+/* ---------- pesquisa no header ---------- */
+.pesq-topo{margin-left:auto}
+.pesq-topo input{font-family:Arial,Helvetica,sans-serif;font-size:14px;padding:9px 14px;border-radius:999px;border:1px solid #444;background:#1a1a1a;color:#fff;outline:none;width:170px}
+.pesq-topo input::placeholder{color:#888}
+.pesq-topo input:focus{border-color:#ffd400}
+/* ---------- página de pesquisa ---------- */
+.pesq-grande{width:100%;font-family:Arial,Helvetica,sans-serif;font-size:18px;padding:15px 20px;border-radius:999px;border:1px solid #555;background:#1a1a1a;color:#fff;outline:none;margin:18px 0 6px}
+.pesq-grande:focus{border-color:#ffd400}
+.pesq-conta{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:14px;margin:10px 0 4px}
+.pesq-dica{font-family:Arial,Helvetica,sans-serif;color:#888;font-size:14px;line-height:1.6}
 nav.main{border-top:1px solid #1e1e1e}
 nav.main .wrap{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
 nav.main .wrap::-webkit-scrollbar{display:none}
@@ -161,6 +171,8 @@ ol.corpo li{font-family:Arial,Helvetica,sans-serif;color:#ccc;font-size:16px;lin
 a.mail{color:#ffd400}
 @media (max-width:640px){
   .topmeta .data{display:none}
+  .pesq-topo{order:3;flex-basis:100%;margin:10px 0 0}
+  .pesq-topo input{width:100%}
   .story{padding:18px 0}
   .bar{width:90px}
   main{padding:24px 16px 40px}
@@ -168,7 +180,7 @@ a.mail{color:#ffd400}
 </style>
 </head>
 <body>
-<header class="top"><div class="topbar"><a class="brand" href="/">A LUPA<span>.</span></a><div class="topmeta"><span class="data">sábado, 26 de dezembro de 2026</span><a class="btn-sub" href="/#newsletter">Subscrever</a></div></div><nav class="main"><div class="wrap"><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></div></nav></header>
+<header class="top"><div class="topbar"><a class="brand" href="/">A LUPA<span>.</span></a><form class="pesq-topo" action="/pesquisa.html" method="get" role="search"><input type="search" name="q" placeholder="Pesquisar…" aria-label="Pesquisar no site"></form><div class="topmeta"><span class="data">sábado, 26 de dezembro de 2026</span><a class="btn-sub" href="/#newsletter">Subscrever</a></div></div><nav class="main"><div class="wrap"><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></div></nav></header>
 <main>
 <h1>Glossário <em>da Lupa.</em></h1><p class="lead">As palavras que usamos em cada comparação — e o que significam.</p><h2 class="seccao">Os veredictos</h2><div class="cards"><div><b>🟢 Coerente</b><span>Os órgãos contam a mesma história, com os mesmos factos e números.</span></div><div><b>🟡 Divergente</b><span>Há diferenças nos números, nas datas ou no enquadramento.</span></div><div><b>🔴 Contraditório</b><span>As versões não são compatíveis, ou o título promete o que o artigo não prova.</span></div></div><h2 class="seccao">Omissão</h2><p class="corpo">Um facto relevante que um órgão não contou — mesmo que tudo o resto esteja certo. Muitas vezes é aqui que a história muda.</p><h2 class="seccao">Clickbait</h2><p class="corpo">Um título feito para o clique, que exagera ou distorce o que o artigo realmente diz.</p><h2 class="seccao">Enquadramento</h2><p class="corpo">A mesma notícia pode ser contada como drama, como rotina ou como polémica. O enquadramento é a escolha do que pôr em primeiro plano — e do que deixar para trás.</p>
 </main>
