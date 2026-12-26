@@ -6,71 +6,175 @@
 <title>Internacional — A Lupa</title>
 <meta name="description" content="Comparações de internacional na Lupa.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<style>  *{box-sizing:border-box;margin:0;padding:0}
-  body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
-  header{padding:28px 24px;border-bottom:1px solid #222;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
-  nav{font-family:Arial,sans-serif;font-size:14px}
-  nav a{color:#bbb;text-decoration:none;margin-left:20px}
-  nav a:hover{color:#ffd400}
-  .brand{font-family:Arial,sans-serif;font-weight:700;letter-spacing:.12em}
-  .brand span{color:#ffd400}
-  details.sobre{display:inline-block;position:relative;margin-left:20px}
-  details.sobre summary{cursor:pointer;list-style:none;color:#bbb}
-  details.sobre summary::-webkit-details-marker{display:none}
-  details.sobre summary:hover{color:#ffd400}
-  .sobre-menu{position:absolute;right:0;top:130%;background:#1a1a1a;border:1px solid #333;border-radius:10px;padding:8px;min-width:170px;z-index:10}
-  .sobre-menu a{display:block;margin:0;padding:8px 10px;color:#bbb}
-  .sobre-menu a:hover{color:#ffd400}
-  main{flex:1;max-width:760px;margin:0 auto;padding:48px 24px;width:100%}
-  .kicker{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
-  h1{font-size:clamp(36px,7vw,56px);line-height:1.08;margin:14px 0 20px}
-  p.lead{font-family:Arial,sans-serif;color:#ddd;font-size:18px;line-height:1.7;margin-bottom:16px}
-  .tema-titulo{font-family:Arial,sans-serif;font-size:22px;color:#ffd400;margin:36px 0 4px}
-  .tema-sub{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-bottom:16px}
-  .card{border:1px solid #333;border-radius:12px;padding:20px 22px;margin-bottom:16px}
-  .card .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-  .card h2{margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif}
-  .card h2 a{color:#fff;text-decoration:none}
-  .card h2 a:hover{color:#ffd400}
-  .card p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
-  .card .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
-  .card .veredicto b{color:#ffd400}
-  .card-destaque{border:1px solid #ffd400;border-radius:12px;padding:20px 22px;margin-bottom:16px}
-  .card-destaque .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-  .card-destaque h2{margin:10px 0 6px;color:#fff;font-size:24px;font-family:Georgia,serif}
-  .card-destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:15px;line-height:1.6}
-  .card-destaque a{color:#ffd400;font-family:Arial,sans-serif;font-size:15px}
-  .vazio{font-family:Arial,sans-serif;color:#777;font-size:15px}
-  .grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:24px}
-  .tile{border:1px solid #333;border-radius:12px;padding:20px 22px;text-decoration:none;display:block}
-  .tile:hover{border-color:#ffd400}
-  .tile .nome{font-family:Arial,sans-serif;color:#ffd400;font-size:13px;letter-spacing:.2em;text-transform:uppercase}
-  .tile h3{color:#fff;font-size:21px;margin:10px 0 6px}
-  .tile p{font-family:Arial,sans-serif;color:#999;font-size:14px;line-height:1.5}
-  .destaque{border:1px solid #ffd400;border-radius:12px;padding:24px;margin-top:24px}
-  .destaque .meta{font-family:Arial,sans-serif;color:#ffd400;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
-  .destaque h2{margin:10px 0 6px;font-size:30px}
-  .destaque h2 a{color:#fff;text-decoration:none}
-  .destaque h2 a:hover{color:#ffd400}
-  .destaque p{font-family:Arial,sans-serif;color:#ccc;font-size:16px;line-height:1.6}
-  .destaque .veredicto{font-family:Arial,sans-serif;color:#999;font-size:14px;margin-top:8px}
-  .destaque .veredicto b{color:#ffd400}
-  a.ig{display:inline-block;margin-top:40px;font-family:Arial,sans-serif;color:#fff;text-decoration:none;border:1px solid #555;border-radius:999px;padding:12px 24px}
-  a.ig:hover{border-color:#ffd400;color:#ffd400}
-  footer{padding:24px;text-align:center;font-family:Arial,sans-serif;color:#777;font-size:13px;border-top:1px solid #222}
-  footer a{color:#999;text-decoration:none}
-  footer a:hover{color:#ffd400}
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:#111;color:#fff;font-family:Georgia,serif;min-height:100vh;display:flex;flex-direction:column}
+a{color:#ffd400}
+.sans{font-family:Arial,Helvetica,sans-serif}
+/* ---------- header ---------- */
+header.top{position:sticky;top:0;z-index:50;background:#111;border-bottom:1px solid #222}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:1060px;margin:0 auto;padding:14px 20px 10px}
+.brand{font-family:Arial,Helvetica,sans-serif;font-weight:800;letter-spacing:.14em;font-size:22px;color:#fff;text-decoration:none;white-space:nowrap}
+.brand span{color:#ffd400}
+.topmeta{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#999;text-align:right}
+.topmeta .data{color:#ccc}
+.btn-sub{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:14px;color:#111;background:#ffd400;border-radius:999px;padding:9px 18px;text-decoration:none;margin-left:12px;white-space:nowrap}
+.btn-sub:hover{background:#ffe14d}
+nav.main{border-top:1px solid #1e1e1e}
+nav.main .wrap{max-width:1060px;margin:0 auto;padding:0 20px;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+nav.main .wrap::-webkit-scrollbar{display:none}
+nav.main a{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#bbb;text-decoration:none;padding:12px 12px 11px;white-space:nowrap;border-bottom:2px solid transparent}
+nav.main a:hover{color:#ffd400}
+nav.main a.activo{color:#ffd400;border-bottom-color:#ffd400}
+details.sobre{position:relative}
+details.sobre summary{cursor:pointer;list-style:none;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#bbb;padding:12px 12px 11px;white-space:nowrap}
+details.sobre summary::-webkit-details-marker{display:none}
+details.sobre summary:hover{color:#ffd400}
+.sobre-menu{position:absolute;right:0;top:calc(100% + 4px);background:#1a1a1a;border:1px solid #333;border-radius:10px;padding:8px;min-width:180px;z-index:60}
+.sobre-menu a{display:block;padding:9px 10px;color:#bbb;border-bottom:none;font-size:14px}
+.sobre-menu a:hover{color:#ffd400}
+/* ---------- layout ---------- */
+main{flex:1;width:100%;max-width:1060px;margin:0 auto;padding:32px 20px 48px}
+.kicker{font-family:Arial,Helvetica,sans-serif;color:#ffd400;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.08;margin:12px 0 14px}
+h1 em{color:#ffd400;font-style:normal}
+.lead{font-family:Arial,Helvetica,sans-serif;color:#ddd;font-size:17px;line-height:1.7;margin-bottom:14px}
+.secao-titulo{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#ffd400;margin:44px 0 4px;padding-top:28px;border-top:1px solid #222}
+.secao-sub{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:14px;line-height:1.6;margin-bottom:18px}
+.secao-sub a{color:#ffd400}
+/* ---------- story rows (Ground News) ---------- */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 6px}
+.chip{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;color:#ccc;background:#1a1a1a;border:1px solid #333;border-radius:999px;padding:8px 15px;cursor:pointer}
+.chip:hover{border-color:#ffd400;color:#ffd400}
+.chip.activo{color:#111;background:#ffd400;border-color:#ffd400}
+.story{display:flex;gap:18px;padding:20px 0;border-bottom:1px solid #222;text-decoration:none}
+.story:hover .story-h{color:#ffd400}
+.story-num{font-family:Arial,Helvetica,sans-serif;font-size:13px;font-weight:700;color:#666;padding-top:4px;min-width:22px}
+.story-body{flex:1;min-width:0}
+.story-tag{font-family:Arial,Helvetica,sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#ffd400}
+.story-tag .data{color:#888;font-weight:400;letter-spacing:0;text-transform:none}
+.story-h{font-size:clamp(21px,3.4vw,27px);line-height:1.25;margin:7px 0 7px;color:#fff}
+.story-p{font-family:Arial,Helvetica,sans-serif;color:#bbb;font-size:15px;line-height:1.6}
+.story-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:10px;font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#999}
+.badge{display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:800;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+.badge.verde{background:#1f9d55;color:#fff}
+.badge.amarelo{background:#ffd400;color:#111}
+.badge.vermelho{background:#e5484d;color:#fff}
+.bar{display:flex;height:6px;border-radius:3px;overflow:hidden;background:#2a2a2a;width:120px;flex:none}
+.bar i{display:block;height:100%}
+.bar .c{background:#ffd400}
+.bar .s{background:#555}
+.bar-label{font-size:12px;color:#888}
+/* ---------- destaque (Daily Briefing) ---------- */
+.destaque{border:1px solid #ffd400;border-radius:14px;padding:26px 24px;margin:26px 0 8px;background:linear-gradient(180deg,#181800 0%,#111 90%)}
+.destaque .meta{font-family:Arial,Helvetica,sans-serif;color:#ffd400;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.destaque h2{margin:12px 0 8px;font-size:clamp(26px,4.5vw,36px);line-height:1.15}
+.destaque h2 a{color:#fff;text-decoration:none}
+.destaque h2 a:hover{color:#ffd400}
+.destaque p{font-family:Arial,Helvetica,sans-serif;color:#ccc;font-size:16px;line-height:1.65}
+.destaque .counts{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:13px;margin-top:12px}
+.destaque .counts b{color:#ffd400}
+/* ---------- tiles ---------- */
+.grelha{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.tile{border:1px solid #333;border-radius:12px;padding:20px 22px;text-decoration:none;display:block;background:#161616}
+.tile:hover{border-color:#ffd400}
+.tile .nome{font-family:Arial,Helvetica,sans-serif;color:#ffd400;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.tile h3{color:#fff;font-size:21px;margin:10px 0 6px}
+.tile p{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:14px;line-height:1.55}
+/* ---------- blindspot / ficha ---------- */
+.blind-card{border:1px solid #e5484d;border-radius:14px;padding:26px 24px;background:#181112}
+.blind-card .meta{font-family:Arial,Helvetica,sans-serif;color:#ff8080;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.blind-card h2{margin:12px 0 8px;font-size:clamp(23px,4vw,30px);line-height:1.2}
+.blind-card h2 a{color:#fff;text-decoration:none}
+.blind-card h2 a:hover{color:#ffd400}
+.blind-card p{font-family:Arial,Helvetica,sans-serif;color:#ccc;font-size:15px;line-height:1.65}
+.silencio{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.6}
+.silencio .col{flex:1;min-width:200px}
+.silencio b{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:6px}
+.silencio .contaram b{color:#1f9d55}
+.silencio .calaram b{color:#ff8080}
+.silencio span{color:#bbb}
+.score{width:100%;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;font-size:15px;margin-top:8px}
+.score th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#888;text-align:left;padding:10px 8px;border-bottom:1px solid #333}
+.score td{padding:11px 8px;border-bottom:1px solid #222;color:#ddd}
+.score td.num{text-align:center}
+.pontos{font-size:15px;letter-spacing:2px;white-space:nowrap}
+.pontos .v{color:#1f9d55}.pontos .a{color:#ffd400}.pontos .r{color:#e5484d}
+/* ---------- article (Full Coverage) ---------- */
+.artigo-head .cobertura{font-family:Arial,Helvetica,sans-serif;font-size:13px;color:#999;margin-top:14px}
+.artigo-head .cobertura b{color:#ffd400}
+h2.seccao{font-family:Arial,Helvetica,sans-serif;font-size:17px;color:#ffd400;margin:32px 0 12px;padding-top:24px;border-top:1px solid #222}
+p.corpo,li.corpo{font-family:Arial,Helvetica,sans-serif;color:#ccc;font-size:16px;line-height:1.7}
+p.corpo{margin-bottom:12px}
+ul.corpo{margin:0 0 12px 20px}
+ul.corpo li{margin-bottom:8px}
+.tabela{width:100%;border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;font-size:15px}
+.tabela th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#888;text-align:left;padding:10px 8px;border-bottom:1px solid #333}
+.tabela td{padding:13px 8px;border-bottom:1px solid #222;vertical-align:top;line-height:1.55}
+.tabela td.orgao{font-weight:700;color:#fff;white-space:nowrap}
+.tabela td.titulo{color:#ddd}
+.callout{border:1px solid #333;border-left:4px solid #ffd400;border-radius:10px;padding:16px 18px;margin:14px 0;background:#161616}
+.callout p{font-family:Arial,Helvetica,sans-serif;color:#ddd;font-size:15px;line-height:1.6}
+.callout b{color:#ffd400}
+.callout.vermelho{border-left-color:#e5484d}
+.callout.vermelho b{color:#ff8080}
+.callout.verde{border-left-color:#1f9d55}
+.callout.verde b{color:#4ade80}
+.slides{margin-top:32px}
+.slides img{width:100%;max-width:540px;display:block;margin:0 auto 20px;border:1px solid #333}
+.links-soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.links-soc a{font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#fff;text-decoration:none;border:1px solid #555;border-radius:999px;padding:10px 18px}
+.links-soc a:hover{border-color:#ffd400;color:#ffd400}
+.back{display:inline-block;margin-top:28px;font-family:Arial,Helvetica,sans-serif;color:#ffd400;text-decoration:none;font-size:15px}
+/* ---------- newsletter / premium ---------- */
+.news{margin-top:56px;border:1px solid #333;border-radius:14px;padding:28px 24px}
+.news h2,.premium h2{font-size:26px;margin-bottom:8px}
+.news p,.premium p{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:15px;line-height:1.6;margin-bottom:18px}
+.news form{display:flex;gap:10px;flex-wrap:wrap}
+.news input[type=email]{flex:1;min-width:220px;font-family:Arial,Helvetica,sans-serif;font-size:16px;padding:13px 16px;border-radius:999px;border:1px solid #555;background:#111;color:#fff;outline:none}
+.news button{font-family:Arial,Helvetica,sans-serif;font-weight:700;font-size:15px;color:#111;background:#ffd400;border:none;border-radius:999px;padding:13px 26px;cursor:pointer}
+.premium{margin-top:20px;border:1px solid #ffd400;border-radius:14px;padding:28px 24px}
+.premium .preco{font-family:Arial,Helvetica,sans-serif;font-size:19px;margin-bottom:6px}
+.premium .preco b{color:#ffd400}
+.premium .fundador{font-family:Arial,Helvetica,sans-serif;color:#bbb;font-size:15px;line-height:1.6;margin-bottom:6px}
+.premium .fundador b{color:#fff}
+.premium .nota{font-family:Arial,Helvetica,sans-serif;color:#999;font-size:15px;line-height:1.6}
+.tag-brevemente{color:#ffd400;font-size:14px;font-family:Arial,Helvetica,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+/* ---------- footer ---------- */
+footer.site{border-top:1px solid #222;padding:36px 20px 28px;background:#0d0d0d}
+footer.site .cols{max-width:1060px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px}
+footer.site h4{font-family:Arial,Helvetica,sans-serif;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#ffd400;margin-bottom:12px}
+footer.site a{display:block;font-family:Arial,Helvetica,sans-serif;font-size:14px;color:#bbb;text-decoration:none;margin-bottom:9px}
+footer.site a:hover{color:#ffd400}
+footer.site .fim{max-width:1060px;margin:28px auto 0;padding-top:20px;border-top:1px solid #1e1e1e;font-family:Arial,Helvetica,sans-serif;color:#777;font-size:13px;text-align:center;line-height:1.8}
+.vazio{font-family:Arial,Helvetica,sans-serif;color:#777;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:16px}
+.cards div{border:1px solid #333;border-radius:12px;padding:20px}
+.cards b{display:block;font-size:17px;margin-bottom:8px}
+.cards span{color:#999;font-size:14px;line-height:1.5;font-family:Arial,Helvetica,sans-serif}
+.rule{border:1px solid #ffd400;border-radius:12px;padding:24px;margin-top:40px}
+.rule p{color:#fff}
+.note{border:1px solid #333;border-radius:12px;padding:24px;margin-top:40px}
+ol.corpo{margin:0 0 12px 22px}
+ol.corpo li{font-family:Arial,Helvetica,sans-serif;color:#ccc;font-size:16px;line-height:1.7;margin-bottom:6px}
+a.mail{color:#ffd400}
+@media (max-width:640px){
+  .topmeta .data{display:none}
+  .story{padding:18px 0}
+  .bar{width:90px}
+  main{padding:24px 16px 40px}
+}
 </style>
 </head>
 <body>
-<header><div class="brand">A LUPA<span>.</span></div><nav><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></nav></header>
+<header class="top"><div class="topbar"><a class="brand" href="/">A LUPA<span>.</span></a><div class="topmeta"><span class="data">sábado, 26 de dezembro de 2026</span><a class="btn-sub" href="/#newsletter">Subscrever</a></div></div><nav class="main"><div class="wrap"><a href="/">Início</a><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html" class="activo">Internacional</a><details class="sobre"><summary>Sobre</summary><div class="sobre-menu"><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div></details></div></nav></header>
 <main>
-  <div class="kicker">Internacional</div>
-  <h1>Internacional</h1>
-  <p class="lead">O mundo lá fora, contado pelos media portugueses.</p>
-  <p class="vazio">Ainda sem comparações neste tema.</p>
-
+<div class="kicker">Internacional</div>
+<h1>Internacional</h1>
+<p class="lead">O mundo lá fora, contado pelos media portugueses.</p>
+<p class="vazio" style="margin-top:24px">Ainda sem comparações neste tema.</p>
 </main>
-<footer>© 2026 A Lupa · Lê. Compara. Decide. · <a href="/arquivo/">Arquivo completo</a> · <a href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">@anossalupa</a></footer>
+<footer class="site"><div class="cols"><div><h4>Secções</h4><a href="/politica.html">Política</a><a href="/economia.html">Economia</a><a href="/desporto.html">Desporto</a><a href="/sociedade.html">Sociedade</a><a href="/cultura.html">Cultura</a><a href="/internacional.html">Internacional</a></div><div><h4>Formatos</h4><a href="/blindspot.html">Blindspot</a><a href="/ficha.html">Ficha de leitura</a><a href="/arquivo/2026-12-25-semana.html">A Semana sob a Lupa</a><a href="/arquivo/2026-12-25-antes-depois.html">Antes e depois</a><a href="/arquivo/">Arquivo completo</a></div><div><h4>Sobre</h4><a href="/metodo.html">Método</a><a href="/fontes.html">Fontes</a><a href="/glossario.html">Glossário</a><a href="/correcoes.html">Correções</a></div><div><h4>Segue a Lupa</h4><a href="https://www.instagram.com/anossalupa" target="_blank" rel="noopener">Instagram @anossalupa</a><a href="https://www.instagram.com/anossalupa.desporto" target="_blank" rel="noopener">Instagram @anossalupa.desporto</a><a href="https://x.com/anossalupa" target="_blank" rel="noopener">X @anossalupa</a><a href="https://www.tiktok.com/@anossalupa" target="_blank" rel="noopener">TikTok @anossalupa</a></div></div><div class="fim">© 2026 A Lupa · Lê. Compara. Decide.<br>A mesma notícia, em vários jornais. Com fontes sempre na legenda.</div></footer>
 </body>
 </html>
