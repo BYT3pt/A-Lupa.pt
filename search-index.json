@@ -1,5 +1,40 @@
 [
  {
+  "titulo": "Já tem acordo. Falta o Sporting.",
+  "kicker": "Mercado · 26 dezembro 2026",
+  "slug": "2026-12-26-maxi-araujo-milan",
+  "data": "26 dezembro 2026",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Maxi Araújo e o Milan entenderam-se — mas o negócio ainda nem começou: a Alvalade nada chegou e o Sporting pede perto dos 80 M€ da cláusula.",
+  "url": "/arquivo/2026-12-26-maxi-araujo-milan.html",
+  "orgaos": [
+   "A Bola",
+   "Dia de Jogo",
+   "OneFootball",
+   "É Golo"
+  ]
+ },
+ {
+  "titulo": "O número que não bate",
+  "kicker": "Mercado · 26 dezembro 2026",
+  "slug": "2026-12-26-suarez-everton",
+  "data": "26 dezembro 2026",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "vermelho",
+  "veredicto_txt": "CONTRADITÓRIO",
+  "resumo": "O Everton ofereceu 45 M€ por Luis Suárez? A CNN Portugal diz 20–25 M€. Nenhum clube confirmou nada.",
+  "url": "/arquivo/2026-12-26-suarez-everton.html",
+  "orgaos": [
+   "Dia de Jogo",
+   "Fora de Jogo",
+   "The Grey Column"
+  ]
+ },
+ {
   "titulo": "A trégua durou uma hora",
   "kicker": "Trégua de Natal · 26 dezembro 2026",
   "slug": "2026-12-26-kiev",
