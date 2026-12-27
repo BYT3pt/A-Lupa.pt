@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "A trégua durou uma hora",
+  "kicker": "Trégua de Natal · 26 dezembro 2026",
+  "slug": "2026-12-26-kiev",
+  "data": "26 dezembro 2026",
+  "tema": "internacional",
+  "tema_nome": "Internacional",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A Rússia voltou a bombardear Kiev uma hora depois de expirar o cessar-fogo de Natal. Os balanços não batem.",
+  "url": "/arquivo/2026-12-26-kiev.html",
+  "orgaos": [
+   "Reuters",
+   "The Kyiv Independent",
+   "UOL",
+   "El País"
+  ]
+ },
+ {
+  "titulo": "33 mulheres mortas. O Estado foi avisado.",
+  "kicker": "Violência doméstica · 26 dezembro 2026",
+  "slug": "2026-12-26-umar",
+  "data": "26 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Pelo menos 33 mulheres foram assassinadas em Portugal em 2026 — mais 27% do que em 2025. Os títulos não contam todos a mesma história.",
+  "url": "/arquivo/2026-12-26-umar.html",
+  "orgaos": [
+   "Expresso",
+   "SIC Notícias",
+   "Público",
+   "Diário de Notícias"
+  ]
+ },
+ {
   "titulo": "O dérbi que só um jornal põe na capa",
   "kicker": "Dérbi · 26 dezembro 2026",
   "slug": "2026-12-26-derbi",
@@ -134,7 +170,7 @@
   "tema_nome": "Especiais",
   "veredicto": "amarelo",
   "veredicto_txt": "DIVERGENTE",
-  "resumo": "CGD, OE2027, Clint Eastwood e greves de fim de ano — o que a semana deixou.",
+  "resumo": "CGD, OE2027, Clint Eastwood morre aos 96 anos e Greves de fim de ano — o que a semana deixou.",
   "url": "/arquivo/2026-12-25-semana.html",
   "orgaos": [
    "Lusa",
