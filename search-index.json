@@ -1,5 +1,44 @@
 [
  {
+  "titulo": "40, 50 ou mais de 100 voos?",
+  "kicker": "Economia · 27 dezembro 2026",
+  "slug": "2026-12-27-ryanair",
+  "data": "27 dezembro 2026",
+  "tema": "economia",
+  "tema_nome": "Economia",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A Ryanair diz que cancelou um «pequeno número» de voos. O DN conta pelo menos 40, o Observador cerca de 50 e o sindicato fala em mais de 100 afetados. Greve de 48 horas do handling, com adesão acima dos 90%.",
+  "url": "/arquivo/2026-12-27-ryanair.html",
+  "orgaos": [
+   "Correio da Manhã",
+   "Expresso",
+   "Observador",
+   "Público",
+   "TVI",
+   "Lusa"
+  ]
+ },
+ {
+  "titulo": "As 12 horas que não são bem 12 horas",
+  "kicker": "Sociedade · 27 dezembro 2026",
+  "slug": "2026-12-27-urgencias",
+  "data": "27 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "O NOW diz que em Santa Maria a espera era de 12 horas. O portal do SNS, às 15h20, diz 2h21 para a primeira observação — as 12h16 eram o tempo já em observação. Em todo o país, os muito urgentes esperaram em média 50 minutos, cinco vezes acima da meta.",
+  "url": "/arquivo/2026-12-27-urgencias.html",
+  "orgaos": [
+   "NOW",
+   "Diário de Notícias",
+   "Correio da Manhã",
+   "Público",
+   "TVI"
+  ]
+ },
+ {
   "titulo": "Já tem acordo. Falta o Sporting.",
   "kicker": "Mercado · 26 dezembro 2026",
   "slug": "2026-12-26-maxi-araujo-milan",
