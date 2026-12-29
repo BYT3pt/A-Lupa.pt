@@ -1,5 +1,22 @@
 [
  {
+  "titulo": "O dérbi é do Benfica",
+  "kicker": "Desporto · 29 dezembro 2026",
+  "slug": "2026-12-29-derbi",
+  "data": "29 dezembro 2026",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Benfica 3-1 Sporting na Luz: Zalazar adiantou os leões aos 5', Pavlidis empatou aos 25', Prestianni virou aos 34' e Lukebakio fechou aos 90+2'. O Benfica fica a 3 pontos do Porto (46-43) e abre 10 de vantagem sobre o Sporting (33).",
+  "url": "/arquivo/2026-12-29-derbi.html",
+  "orgaos": [
+   "Flashscore",
+   "Apito Final",
+   "Blog Visão de Mercado"
+  ]
+ },
+ {
   "titulo": "O Porto fecha o ano a ganhar",
   "kicker": "Desporto · 28 dezembro 2026",
   "slug": "2026-12-28-porto-nacional",
