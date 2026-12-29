@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "A lei que ainda não é lei",
+  "kicker": "Sociedade · 28 dezembro 2026",
+  "slug": "2026-12-28-arrendamento",
+  "data": "28 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Há senhorios a aplicar as novas regras do arrendamento antes de o Parlamento as aprovar. A lei ainda não existe: é só a Proposta de Lei n.º 103/XVII/1.ª, aprovada na generalidade a 30 de setembro. A Associação dos Inquilinos fala em dezenas de casos; a dos Proprietários diz não conhecer nenhum.",
+  "url": "/arquivo/2026-12-28-arrendamento.html",
+  "orgaos": [
+   "Público",
+   "Jornal de Notícias",
+   "Diário de Notícias",
+   "Hora H"
+  ]
+ },
+ {
+  "titulo": "300 mil euros para o homem errado",
+  "kicker": "Sociedade · 28 dezembro 2026",
+  "slug": "2026-12-28-pj-leixoes",
+  "data": "28 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "verde",
+  "veredicto_txt": "COERENTE",
+  "resumo": "Dois traficantes ofereceram 300 mil euros a um funcionário do Porto de Leixões para tirar a droga do contentor. Era um inspetor encoberto da PJ. A conta não fecha: 3.000 € por quilo dão 300 mil a 100 quilos — mas foram apreendidos 117.",
+  "url": "/arquivo/2026-12-28-pj-leixoes.html",
+  "orgaos": [
+   "Jornal de Notícias",
+   "Rádio Festival",
+   "Diário de Notícias",
+   "SIC Notícias"
+  ]
+ },
+ {
   "titulo": "EUA bombardeiam Cuba. Duas versões, zero provas.",
   "kicker": "Flash · 28 dezembro 2026",
   "slug": "2026-12-28-cuba",
