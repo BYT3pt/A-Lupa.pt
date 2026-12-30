@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "Cuba rompe com os EUA",
+  "kicker": "Internacional · 29 dezembro 2026",
+  "slug": "2026-12-29-cuba",
+  "data": "29 dezembro 2026",
+  "tema": "internacional",
+  "tema_nome": "Internacional",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Cuba rompeu relações com os EUA horas depois do bombardeamento do porto de Havana. A ONU reuniu-se de emergência — 3h30, sem voto nem resolução. Portugal assume a presidência do Conselho de Segurança na sexta-feira e ainda não disse se o ataque foi ilegal.",
+  "url": "/arquivo/2026-12-29-cuba.html",
+  "orgaos": [
+   "RTP",
+   "Expresso",
+   "Diário de Notícias",
+   "CNN Portugal"
+  ]
+ },
+ {
+  "titulo": "12 horas à espera nas urgências",
+  "kicker": "Sociedade · 29 dezembro 2026",
+  "slug": "2026-12-29-urgencias",
+  "data": "29 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "No Barreiro, os doentes urgentes esperaram mais de 12 horas por um médico — 12 vezes o máximo recomendado de 60 minutos. Amadora-Sintra: 7h52. Garcia de Orta: 6h16. Algumas ULS estão em nível amarelo, mas a ministra não diz quais.",
+  "url": "/arquivo/2026-12-29-urgencias.html",
+  "orgaos": [
+   "Expresso",
+   "Correio da Manhã",
+   "TSF",
+   "TVI Notícias"
+  ]
+ },
+ {
   "titulo": "O dérbi é do Benfica",
   "kicker": "Desporto · 29 dezembro 2026",
   "slug": "2026-12-29-derbi",
