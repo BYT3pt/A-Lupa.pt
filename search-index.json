@@ -1,5 +1,23 @@
 [
  {
+  "titulo": "A inflação desce. O ano fecha mais caro.",
+  "kicker": "Economia · 30 dezembro 2026",
+  "slug": "2026-12-30-inflacao",
+  "data": "30 dezembro 2026",
+  "tema": "economia",
+  "tema_nome": "Economia",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Em dezembro, os preços subiram 3,0% face a dezembro de 2025 — menos que os 3,4% de novembro. Mas a média de 2026 foi 3,1%, a mais alta desde 2023 e acima dos 2,3% de 2025.",
+  "url": "/arquivo/2026-12-30-inflacao.html",
+  "orgaos": [
+   "M80",
+   "Público",
+   "Jornal de Negócios",
+   "24horas"
+  ]
+ },
+ {
   "titulo": "O último jogo de 2026 acaba empatado",
   "kicker": "Desporto · 30 dezembro 2026",
   "slug": "2026-12-30-estoril-alverca",
