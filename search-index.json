@@ -1,5 +1,39 @@
 [
  {
+  "titulo": "História em Felgueiras",
+  "kicker": "Desporto · 31 dezembro 2026",
+  "slug": "2026-12-31-felgueiras-estrela",
+  "data": "31 dezembro 2026",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "O Felgueiras fez história na Taça. 2-0 ao Estrela, na manhã de 31 de dezembro, e primeira vez nos quartos de final — onde espera o Sporting, a 3 de fevereiro, em Alvalade. Ventura marcou aos 72', Lucas Duarte aos 78'.",
+  "url": "/arquivo/2026-12-31-felgueiras-estrela.html",
+  "orgaos": [
+   "Flashscore",
+   "Dia de Jogo",
+   "Marcoense FM"
+  ]
+ },
+ {
+  "titulo": "A corrida é mesmo a dois?",
+  "kicker": "Desporto · 31 dezembro 2026",
+  "slug": "2026-12-31-corrida-a-dois",
+  "data": "31 dezembro 2026",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A corrida ao título é mesmo só a dois? No fecho de 2026, o Porto lidera com 46 pontos, o Benfica segue com 43 e o Sporting fica nos 33. As capas dizem que a luta está «reduzida a dois» e o Correio da Manhã dá o Sporting como «fora da luta pelo título».",
+  "url": "/arquivo/2026-12-31-corrida-a-dois.html",
+  "orgaos": [
+   "LusoAmericano",
+   "Apito Final",
+   "A Bola"
+  ]
+ },
+ {
   "titulo": "A noite do ano sem comboios",
   "kicker": "Sociedade · 31 dezembro 2026",
   "slug": "2026-12-31-greves",
