@@ -1,5 +1,43 @@
 [
  {
+  "titulo": "A noite do ano sem comboios",
+  "kicker": "Sociedade · 31 dezembro 2026",
+  "slug": "2026-12-31-greves",
+  "data": "31 dezembro 2026",
+  "tema": "sociedade",
+  "tema_nome": "Sociedade",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A greve total dos maquinistas da CP foi das 20h00 de 31 de dezembro às 06h00 de 1 de janeiro, sem serviços mínimos. Mas às 16h00 já estavam suprimidos 199 comboios em 800 — um em cada quatro — e mais de metade dos de longo curso. A greve ainda não tinha começado.",
+  "url": "/arquivo/2026-12-31-greves.html",
+  "orgaos": [
+   "RTP",
+   "CNN Portugal",
+   "Diário de Notícias",
+   "24horas",
+   "Lusa"
+  ]
+ },
+ {
+  "titulo": "Trabalhar e continuar pobre",
+  "kicker": "Economia · 31 dezembro 2026",
+  "slug": "2026-12-31-trabalhadores-pobres",
+  "data": "31 dezembro 2026",
+  "tema": "economia",
+  "tema_nome": "Economia",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "Em 2025, 11% de quem trabalhava estava em risco de pobreza — contra 8,6% um ano antes. É o valor mais alto desde que há registos, em 2003. O risco geral subiu para 16,6%: cerca de 1,9 milhões de pessoas vivem com menos de 778 euros por mês por adulto equivalente.",
+  "url": "/arquivo/2026-12-31-trabalhadores-pobres.html",
+  "orgaos": [
+   "SIC Notícias",
+   "RTP",
+   "Diário de Notícias",
+   "Correio da Manhã",
+   "Lusa"
+  ]
+ },
+ {
   "titulo": "A inflação desce. O ano fecha mais caro.",
   "kicker": "Economia · 30 dezembro 2026",
   "slug": "2026-12-30-inflacao",
