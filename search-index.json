@@ -1,5 +1,41 @@
 [
  {
+  "titulo": "De volta à Luz",
+  "kicker": "Desporto · 1 janeiro 2027",
+  "slug": "2027-01-01-ivanovic",
+  "data": "1 janeiro 2027",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "O Benfica abriu 2027 com o regresso de Franjo Ivanovic: o empréstimo ao Lens foi cortado seis meses antes do fim e o avançado croata, de 23 anos, volta a estar às ordens de Marco Silva. No Lens fez 16 jogos, 725 minutos e 3 golos.",
+  "url": "/arquivo/2027-01-01-ivanovic.html",
+  "orgaos": [
+   "A Bola",
+   "Flashscore",
+   "Desporto365",
+   "24h"
+  ]
+ },
+ {
+  "titulo": "383 dias depois",
+  "kicker": "Desporto · 1 janeiro 2027",
+  "slug": "2027-01-01-vasco-sousa",
+  "data": "1 janeiro 2027",
+  "tema": "desporto",
+  "tema_nome": "Desporto",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "383 dias depois, Vasco Sousa voltou a treinar com o FC Porto. Foi no treino aberto de Ano Novo, no Dragão, perante 27.225 adeptos — o clube celebrou «383 dias de espera. 383 dias de luta.»",
+  "url": "/arquivo/2027-01-01-vasco-sousa.html",
+  "orgaos": [
+   "24h",
+   "Dia de Jogo",
+   "Record",
+   "Lusa"
+  ]
+ },
+ {
   "titulo": "Ser português ficou mais difícil",
   "kicker": "Nacionalidade · 1 janeiro 2027",
   "slug": "2027-01-01-nacionalidade",
