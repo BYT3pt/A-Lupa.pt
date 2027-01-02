@@ -1,5 +1,43 @@
 [
  {
+  "titulo": "Ser português ficou mais difícil",
+  "kicker": "Nacionalidade · 1 janeiro 2027",
+  "slug": "2027-01-01-nacionalidade",
+  "data": "1 janeiro 2027",
+  "tema": "politica",
+  "tema_nome": "Política",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A partir de 1 de janeiro, a naturalização exige 7 anos de residência legal para cidadãos da União Europeia e de países de língua portuguesa, e 10 anos para os restantes — antes eram 5 anos para todos. Os filhos de estrangeiros nascidos em Portugal passam a precisar de uma declaração expressa de vontade e de um progenitor com 5 ou mais anos de residência legal; antes bastava 1 ano.",
+  "url": "/arquivo/2027-01-01-nacionalidade.html",
+  "orgaos": [
+   "RTP",
+   "SIC Notícias",
+   "Diário de Notícias",
+   "TVC",
+   "Lusa"
+  ]
+ },
+ {
+  "titulo": "O imposto que subiu por um dia",
+  "kicker": "Combustíveis · 31 dezembro – 1 janeiro",
+  "slug": "2027-01-01-isp",
+  "data": "1 janeiro 2027",
+  "tema": "economia",
+  "tema_nome": "Economia",
+  "veredicto": "amarelo",
+  "veredicto_txt": "DIVERGENTE",
+  "resumo": "A 31 de dezembro, o ISP da gasolina passou de 47,156 para 61,364 cêntimos por litro, e o do gasóleo de 30,568 para 40. Com IVA, mais 17,5 cêntimos na gasolina e 11,6 no gasóleo. A 1 de janeiro, o imposto já tinha descido — para 45,452 e 29,226, abaixo do que estava antes.",
+  "url": "/arquivo/2027-01-01-isp.html",
+  "orgaos": [
+   "SIC Notícias",
+   "Diário de Notícias",
+   "Sábado",
+   "CNN Portugal",
+   "Lusa"
+  ]
+ },
+ {
   "titulo": "História em Felgueiras",
   "kicker": "Desporto · 31 dezembro 2026",
   "slug": "2026-12-31-felgueiras-estrela",
